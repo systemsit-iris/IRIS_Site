@@ -14,11 +14,13 @@ interface NavLink {
 
 const navLinks: NavLink[] = [
   { href: "/", label: "HOME" },
+  { href: "/sponsors", label: "SPONSORS" },
   { href: "/events", label: "EVENTS" },
-  // { href: "/gallery", label: "GALLERY" },
   { href: "/past", label: "PAST" },
   { href: "/team", label: "TEAM" },
+  { href: "/about#campus-map", label: "MAP" },
   { href: "/about", label: "ABOUT" },
+  { href: "/game", label: "ARCADE" },
 ];
 
 // Desktop: links split on either side of the centre logo
